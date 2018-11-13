@@ -25,7 +25,7 @@ ssh alarm@192.168.2.1
   At this point the SSH connection is terminated and it is possible to re-connect using the new password.
   
 
-## Configuration of the domestic WiFi
+## CONFIGURATION OF THE DOMESTIC WiFi
 
 **WARNING**: The ‘*root*’ user is disabled for security concerns. Administrative tasks are possible only by using the ‘***sudo***’ command.
 
@@ -91,7 +91,7 @@ then
   * type the new passphrase (it should be composed of at least 8 and max. 63 characters)
   * re-type the new passphrase to confirm it.
 
-## CHANGE THE EDGE AP PASSPHRASE
+## ENABLE/DISABLE THE EDGE AP FUNCTIONALITY
 It is possible to disable the WiFi network activated by Edge Gateway if not needed by using the following commands:
 
   ```bash
