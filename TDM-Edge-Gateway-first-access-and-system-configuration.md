@@ -1,4 +1,5 @@
-### 2.2 FIRST ACCESS TO THE EDGE GATEWAY AND WIFI CONFIGURATION
+# TDM Edge Gateway first access and system configuration
+## FIRST ACCESS TO THE EDGE GATEWAY
 At the first boot the Edge Gateway exposes an access point, with a own private WiFi network, useful for accessing the system. 
 
 1. Insert the microSD card to the Raspberry Pi and connect to the 5V power supply;
@@ -24,7 +25,7 @@ ssh alarm@192.168.2.1
   At this point the SSH connection is terminated and it is possible to re-connect using the new password.
   
 
-#### Configuration of the local WiFi on the Edge Gateway
+## Configuration of the domestic WiFi
 
 **WARNING**: The ‘*root*’ user is disabled for security concerns. Administrative tasks are possible only by using the ‘***sudo***’ command.
 
@@ -64,7 +65,7 @@ wpa_passphrase "<ESSID>" > /etc/wpa_supplicant/wpa_supplicant-wlan0.conf
   ```
 
 
-#### Change of the user password and Wifi passphrase
+## CHANGE THE USER PASSWORD
 
 For later changes of the password of the ‘*alarm*’ user type:
 
@@ -77,7 +78,8 @@ then
   * type the current password ‘*alarm*’
   * type the new password (it should be composed of at least 8 characters)
   * re-type the new password to confirm it
-  
+
+## CHANGE THE EDGE AP PASSPHRASE
 To change the passphrase of the WiFi network activated by Edge Gateway, type:
 
   ```bash
@@ -89,6 +91,7 @@ then
   * type the new passphrase (it should be composed of at least 8 and max. 63 characters)
   * re-type the new passphrase to confirm it.
 
+## CHANGE THE EDGE AP PASSPHRASE
 It is possible to disable the WiFi network activated by Edge Gateway if not needed by using the following commands:
 
   ```bash
@@ -104,12 +107,3 @@ sudo -s
   ```
 
 and insert the password.
-
-#### 2.3.1 Development version 
-
-  ```bash
-cd /opt
-git clone https://github.com/tdm-project/tdm-edge.git
-cd tdm-edge
-git checkout develop
-  ```
