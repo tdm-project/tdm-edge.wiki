@@ -50,12 +50,15 @@ wpa_passphrase "<ESSID>" > /etc/wpa_supplicant/wpa_supplicant-wlan0.conf
   ```bash
   systemctl restart wpa_supplicant@wlan0
   ```
+  
+  The Edge console can be unresponsive for some seconds while trying to connect to the WiFi network.
 
 9. If all the previous steps have been completed without errors, the IP address assigned from the local WiFi router can be retrieved by using the following command:
 
   ```bash
   ifconfig wlan0
   ```
+
   Note down the IP so that it can be used for later access and for configuring the monitoring stations.
   
 10. If the previous commands were issued from a ‘***sudo***’ shell, exit by pressing **CTRL+D** or typing:
@@ -92,18 +95,17 @@ then
   * re-type the new passphrase to confirm it.
 
 ## ENABLE/DISABLE THE EDGE AP FUNCTIONALITY
-It is possible to disable the WiFi network activated by Edge Gateway if not needed by using the following commands:
+Once configured to use the domestic WiFi, the Edge AP is disabled after the reboot.
+It can be re-enabled editing the file '_**/etc/default/tdm-services**_' and setting the variable '_**ALWAYS_RUN_AP**_' to '_**1**_' (the default value is '_0_'):
 
   ```bash
-sudo systemctl disable start_ap
-sudo systemctl stop start_ap
+ALWAYS_RUN_AP=1
   ```
 
-### 2.3 INSTALLATION OF THE TDM SOFTWARE
-To execute the operation described in the next sections, access via SSH to the Edge Gateway by using the previously annotated IP address and the ‘*alarm*’ user. Then, access to a privileged session typing:
+In the same way, it can be disabled setting '_**ALWAYS_RUN_AP**_' to '_**0**_':
 
   ```bash
-sudo -s
+ALWAYS_RUN_AP=0
   ```
 
-and insert the password.
+The settings will be effective after the reboot.
