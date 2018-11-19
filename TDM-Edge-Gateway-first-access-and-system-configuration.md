@@ -25,7 +25,7 @@ ssh alarm@192.168.2.1
   At this point the SSH connection is terminated and it is possible to re-connect using the new password.
   
 
-## CONFIGURATION OF THE DOMESTIC WiFi
+## CONFIGURATION OF THE DOMESTIC WIFI
 
 **WARNING**: The ‘*root*’ user is disabled for security concerns. Administrative tasks are possible only by using the ‘***sudo***’ command.
 
