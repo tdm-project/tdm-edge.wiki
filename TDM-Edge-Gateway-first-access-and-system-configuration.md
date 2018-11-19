@@ -1,4 +1,4 @@
-# TDM Edge Gateway first access and system configuration
+
 ## FIRST ACCESS TO THE EDGE GATEWAY
 At the first boot the Edge Gateway exposes an access point, with a own private WiFi network, useful for accessing the system. 
 
@@ -68,7 +68,7 @@ wpa_passphrase "<ESSID>" > /etc/wpa_supplicant/wpa_supplicant-wlan0.conf
   ```
 
 
-## CHANGE THE USER PASSWORD
+## PASSWORD CHANGE OF THE LOCAL USER
 
 For later changes of the password of the ‘*alarm*’ user type:
 
@@ -82,7 +82,7 @@ then
   * type the new password (it should be composed of at least 8 characters)
   * re-type the new password to confirm it
 
-## CHANGE THE EDGE AP PASSPHRASE
+## PASSPHRASE CHANGE OF THE EDGE AP WIRELESS LAN
 To change the passphrase of the WiFi network activated by Edge Gateway, type:
 
   ```bash
