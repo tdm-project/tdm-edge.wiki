@@ -31,6 +31,10 @@ The described installation procedure allow to:
 
 4. Launch Etcher and follow the steps:
     * Click on '***Select image***' and select the file *tdmimage-latest.img.xz* previously downloaded (it is not necessary to uncomprezz the xz file!);
+
+![](/images/image_button.png) |
+--- |
+
     * Click on '***Select Drive***' and select the SD Card Reader drive (be careful to choose the correct drive);
     * Click on '***Flash***' and wait until it finishes.
 
