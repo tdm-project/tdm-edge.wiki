@@ -2,10 +2,10 @@
 ## REQUIREMENTS
 The installation requirements are:
 
-* A PC with a Linux distribution and a SD/microSD card reader;
-* ‘root’ privileges;
+* A PC with any of a Linux distribution, Microsoft Windows or Mac OS X and a SD/microSD card reader;
+* 'administrator' or ‘root’ privileges;
 * SD/microSD adapter;
-* WiFi connection.
+* Internet connection.
 
 The current Edge Gateway version is composed by:
 
@@ -30,9 +30,9 @@ The described installation procedure allow to:
 3. Insert the microSD to the SD card reader (use the adapter if needed);
 
 4. Launch Etcher and follow the steps:
-    * At first step select the *tdmimage-latest.img.xz* downloaded (it is not necessary to uncomprezz the xz file!);
-    * At second step select the SD (be careful to choose the correct drive);
-    * Click on Flash and wait until it finishes.
+    * Click on '***Select image***' and select the file *tdmimage-latest.img.xz* previously downloaded (it is not necessary to uncomprezz the xz file!);
+    * Click on '***Select Drive***' and select the SD Card Reader drive (be careful to choose the correct drive);
+    * Click on '***Flash***' and wait until it finishes.
 
 5. Remove the microSD form the adapter and insert it into the Edge Gateway microSD drive.
 
