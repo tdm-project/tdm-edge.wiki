@@ -30,13 +30,21 @@ The described installation procedure allow to:
 3. Insert the microSD to the SD card reader (use the adapter if needed);
 
 4. Launch Etcher and follow the steps:
-    * Click on '***Select image***' and select the file *tdmimage-latest.img.xz* previously downloaded (it is not necessary to uncomprezz the xz file!);
+    * Click on '***Select image***' and select the file *tdmimage-latest.img.xz* previously downloaded (uncompress the xz file is not necessary);
 
-[[images/image_button.png]] | [[images/image_selection.png]] |
---- | --- |
+      [[images/image_button.png]] | [[images/image_selection.png]] |
+      --- | --- |
 
     * Click on '***Select Drive***' and select the SD Card Reader drive (be careful to choose the correct drive);
+
+      [[images/drive_button.png]] | [[images/drive_selection.png]] |
+      --- | --- |
+
     * Click on '***Flash***' and wait until it finishes.
+
+      [[images/flash_button.png]] | [[images/flashing.png]] |
+      --- | --- |
+
 
 5. Remove the microSD form the adapter and insert it into the Edge Gateway microSD drive.
 
