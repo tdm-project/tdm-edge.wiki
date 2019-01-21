@@ -1,7 +1,7 @@
 Welcome to the new wiki page of the TDM Edge Gateway device!
 
 Documentation:
-### [Image installation using Etcher (easier and fast)](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-Installation-with-Etcher)
+### [Image installation using Etcher (easy and fast)](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-Installation-with-Etcher)
 
 ### [Image installation using Tar (non-trivial, for advanced users)](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-Installation)
 
