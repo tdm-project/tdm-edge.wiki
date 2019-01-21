@@ -122,3 +122,5 @@ If the previous commands were issued from a ‘***sudo***’ shell, exit by pres
   ```bash
 exit
   ```
+
+10. Reboot the Edge Gateway
