@@ -1,0 +1,20 @@
+# Mobile SFDS for TDM
+
+## Bill of materials:
+
+### Measurement Station
+* NodeMCU ESP8266 Micro-controller board
+* NOVA SDS011 fine dust sensor
+* BME280 Temperature, Humidity, and Barometric Pressure sensor
+* NEO-6M GPS Module
+* Breadboard 400 points
+* Dupont cables Male-Female, 20 cm
+* USB - microUSB cable
+* Enclosure
+* Flexible tube, diameter 6 mm
+
+### Mobile edge
+ * Raspberry PI 3+
+ * MicroSD 16 GB class 10
+ * Enclosure for Raspberry PI 3
+ * Power Bank 10000 mAh
