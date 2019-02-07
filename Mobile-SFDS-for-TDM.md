@@ -18,3 +18,9 @@
  * MicroSD 16 GB class 10
  * Enclosure for Raspberry PI 3
  * Power Bank 10000 mAh
+
+      [[images/bme280.jpg]] | [[images/nodemcu.jpg]] |
+      --- | --- |
+
+      [[images/sds011.jpg]] | [[images/gps_neo_6m.jpg]] |
+      --- | --- |
