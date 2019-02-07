@@ -26,3 +26,9 @@
       [[images/sds011.jpg]] | [[images/gps_neo_6m.jpg]] |
       --- | --- |
       SDS011 | NEO-6M GPS Module
+
+## Assembly
+
+[[images/tdm_mobile_bb.png]] |
+--- |
+Assembly with breadboard |
