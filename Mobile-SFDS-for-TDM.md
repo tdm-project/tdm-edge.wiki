@@ -7,6 +7,8 @@
 * NEO-6M GPS Module
 * Breadboard 400 points
 * Dupont cables Male-Female, 20 cm
+* Dupont cables Male-Male, 10 cm
+* Male Pin Header, right angle (optional)
 * USB - microUSB cable
 * Enclosure
 * Flexible tube, diameter 6 mm
