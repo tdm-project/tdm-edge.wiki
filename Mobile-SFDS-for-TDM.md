@@ -1,5 +1,3 @@
-# Mobile SFDS for TDM
-
 ## Bill of materials:
 
 ### Measurement Station
