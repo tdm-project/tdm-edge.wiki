@@ -33,6 +33,6 @@
 
 ## Assembly
 
-[[images/tdm_mobile_bb.png]] |
---- |
-Assembly with breadboard |
+      [[images/tdm_mobile_bb.png]] |
+      --- |
+      Assembly with breadboard |
