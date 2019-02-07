@@ -27,6 +27,9 @@ BME280 | NodeMCU |
 --- | --- |
 SDS011 | NEO-6M GPS Module
 
+## Right Angled BME280 sensor Module
+In some assembly, a right angled male pin header can be used as connector for the BME280 module for the deployment of the sensor out of the enclosure.
+
 [[images/male_pin_header_angled.jpg]] | [[images/bme280_right_angle.jpg]] |
 --- | --- |
 Male Pin Header, right angle | BME280 sensor with right angled pin header |
