@@ -19,20 +19,20 @@
  * Enclosure for Raspberry PI 3
  * Power Bank 10000 mAh
 
-      [[images/bme280.jpg]] | [[images/nodemcu.jpg]] |
-      --- | --- |
-      BME280 | NodeMCU |
+[[images/bme280.jpg]] | [[images/nodemcu.jpg]] |
+--- | --- |
+BME280 | NodeMCU |
 
-      [[images/sds011.jpg]] | [[images/gps_neo_6m.jpg]] |
-      --- | --- |
-      SDS011 | NEO-6M GPS Module
+[[images/sds011.jpg]] | [[images/gps_neo_6m.jpg]] |
+--- | --- |
+SDS011 | NEO-6M GPS Module
 
-      [[images/male_pin_header_angled.jpg]] | [[images/bme280_right_angle.jpg]] |
-      --- | --- |
-      Male Pin Header, right angle | BME280 sensor with right angled pin header |
+[[images/male_pin_header_angled.jpg]] | [[images/bme280_right_angle.jpg]] |
+--- | --- |
+Male Pin Header, right angle | BME280 sensor with right angled pin header |
 
 ## Assembly
 
-      [[images/tdm_mobile_bb.png]] |
-      --- |
-      Assembly with breadboard |
+[[images/tdm_mobile_bb.png]] |
+--- |
+Assembly with breadboard |
