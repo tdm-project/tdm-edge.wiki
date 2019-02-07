@@ -21,6 +21,8 @@
 
       [[images/bme280.jpg]] | [[images/nodemcu.jpg]] |
       --- | --- |
+      BME280 | NodeMCU |
 
       [[images/sds011.jpg]] | [[images/gps_neo_6m.jpg]] |
       --- | --- |
+      SDS011 | NEO-6M GPS Module
