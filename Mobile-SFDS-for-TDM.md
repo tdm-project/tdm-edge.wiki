@@ -27,6 +27,10 @@
       --- | --- |
       SDS011 | NEO-6M GPS Module
 
+      [[images/male_pin_header_angled.jpg]] | [[images/bme280_right_angle.jpg]] |
+      --- | --- |
+      Male Pin Header, right angle | BME280 sensor with right angled pin header |
+
 ## Assembly
 
 [[images/tdm_mobile_bb.png]] |
