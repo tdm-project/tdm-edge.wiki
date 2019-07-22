@@ -1,11 +1,12 @@
 Welcome to the new wiki page of the TDM Edge Gateway device!
 
-## Current Documentation:
-### [Image installation using Etcher](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-Installation-with-Etcher)
+# Current Documentation
+## Installation and Configuration
+### 1. [Image installation using Etcher](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-Installation-with-Etcher)
 
-### [First access to the Edge Gateway](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-first-access-and-system-configuration)
+### 2. [First access to the Edge Gateway](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-first-access-and-system-configuration)
 
-### [Root partition resizing](https://github.com/tdm-project/tdm-edge/wiki/Root-partition-resizing)
+### 3. [Root partition resizing](https://github.com/tdm-project/tdm-edge/wiki/Root-partition-resizing)
 
 ## Obsolete documentation (no longer valid, only for legacy systems)
 ### [Image installation using Tar](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-Installation)
