@@ -49,3 +49,30 @@ The described installation procedure allow to:
 5. Remove the microSD form the adapter and insert it into the Edge Gateway microSD drive.
 
 6. Switch on the Edge Gateway and follow the steps from the ***[TDM Edge Gateway first access and system configuration](https://github.com/tdm-project/tdm-edge/wiki/TDM-Edge-Gateway-first-access-and-system-configuration)*** page.
+
+
+### ADVANCED USERS ON LINUX: Writing the image with dd
+
+If you're already familiar with the Linux command line, you can skip installing Balena Etcher and user the standard Linux `dd` utility.
+
+***Warning:  risk of losing all data on your computer!!***
+
+All the warnings from the previous section apply. In addition, Balena Etcher protects you from some destructive mistakes:  with `dd` you don't have any protection.  **Make sure and double check your commands and the device to which you're writing**.
+
+
+1. Download the latest image for the TDM Edge Gateway from the ***[Official Repository](https://static-repo.tdm-project.it/repo/iso/edge-gateway/tdmimage-latest.img.xz)***.
+
+2. Insert the microSD to the SD card reader (use the adapter if needed); figure out the device corresponding to your SD card reader.
+
+3. Write the image.  **Make sure** you have the write device for the SD card reader.
+Execute the following command:
+
+    `xzcat tdmimage-latest.img.xz | dd of=/dev/your_sd_card_reader bs=4M status=progress`
+
+You may need to run it as `root` to have appropriate privileges to write to the device.
+
+4. Continue from step 5 in the regular procedure above.
+
+#### Tips
+
+To find the device associated to your sd card reader, it may be of help to follow the messages the kernel prints as you plug in the card.  Run `dmesg --follow` on the console and monitor its output as you plug in the SD card.
