@@ -16,3 +16,17 @@ Enter to the edge Gateway console:
 ```
 
 ### Backup InfluxDB database
+Enter to the Edge Gateway console:
+```
+# cd /opt/tdm-edge/
+# mkdir /home/alarm/influxbackup/
+# docker cp tdm_influxdb:/var/lib/influxdb /home/alarm/influxbackup/
+```
+The folder '_/home/alarm/influxbackup/_' contains the raw db files.
+
+To export the database:
+```
+# docker-compose exec influxdb influx_inspect export -datadir /var/lib/influxdb/data  -waldir /var/lib/influxdb/wal -out /root/influxdb.dmp -compress
+# docker cp tdm_influxdb:/root/influxdb.dmp /home/alarm/
+```
+
