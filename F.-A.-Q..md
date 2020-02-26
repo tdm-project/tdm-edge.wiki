@@ -30,3 +30,11 @@ To export the database:
 # docker cp tdm_influxdb:/root/influxdb.dmp /home/alarm/
 ```
 
+### Restore InfluxDB database
+Suppose the db dump file to import is '_/home/alarm/influxdb.dmp_', enter to the Edge Gateway console, then:
+
+```
+# cd /opt/tdm-edge/
+# docker cp /home/alarm/influxdb.dmp tdm_influxdb:/root/
+# docker-compose exec influxdb influx -import -compressed -path /root/influxdb.dmp
+```
