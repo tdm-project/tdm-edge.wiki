@@ -1,0 +1,18 @@
+# Frequently Asked Questions
+## InfluxDB
+### No recent data after reboot
+See [InfluxDB seems not saving the data](#influxdb-seems-not-saving-the-data).
+### InfluxDB seems not saving the data
+Some file in the database may be corrupted.
+
+Enter to the edge Gateway console:
+```
+# cd /opt/tdm-edge/
+# docker-compose exec influxdb "cp -rp /var/lib/influxdb /root/influxbackup/"
+# docker-compose exec influxdb influx_inspect export -datadir /var/lib/influxdb/data  -waldir /var/lib/influxdb/wal -out /root/influxdb.dmp -compress
+# docker-compose exec influxdb "rm -rf /var/lib/influxdb/*"
+# docker-compose restart influxdb
+# docker-compose exec influxdb influx -import -compressed -path /root/influxdb.dmp
+```
+
+### Backup InfluxDB database
